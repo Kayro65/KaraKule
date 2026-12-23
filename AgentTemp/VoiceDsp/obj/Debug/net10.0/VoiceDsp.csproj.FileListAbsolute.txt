@@ -1,0 +1,14 @@
+C:\Users\kaayr\OneDrive\Desktop\Karakule\KaraKule\AgentTemp\VoiceDsp\bin\Debug\net10.0\VoiceDsp.exe
+C:\Users\kaayr\OneDrive\Desktop\Karakule\KaraKule\AgentTemp\VoiceDsp\bin\Debug\net10.0\VoiceDsp.deps.json
+C:\Users\kaayr\OneDrive\Desktop\Karakule\KaraKule\AgentTemp\VoiceDsp\bin\Debug\net10.0\VoiceDsp.runtimeconfig.json
+C:\Users\kaayr\OneDrive\Desktop\Karakule\KaraKule\AgentTemp\VoiceDsp\bin\Debug\net10.0\VoiceDsp.dll
+C:\Users\kaayr\OneDrive\Desktop\Karakule\KaraKule\AgentTemp\VoiceDsp\bin\Debug\net10.0\VoiceDsp.pdb
+C:\Users\kaayr\OneDrive\Desktop\Karakule\KaraKule\AgentTemp\VoiceDsp\obj\Debug\net10.0\VoiceDsp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kaayr\OneDrive\Desktop\Karakule\KaraKule\AgentTemp\VoiceDsp\obj\Debug\net10.0\VoiceDsp.AssemblyInfoInputs.cache
+C:\Users\kaayr\OneDrive\Desktop\Karakule\KaraKule\AgentTemp\VoiceDsp\obj\Debug\net10.0\VoiceDsp.AssemblyInfo.cs
+C:\Users\kaayr\OneDrive\Desktop\Karakule\KaraKule\AgentTemp\VoiceDsp\obj\Debug\net10.0\VoiceDsp.csproj.CoreCompileInputs.cache
+C:\Users\kaayr\OneDrive\Desktop\Karakule\KaraKule\AgentTemp\VoiceDsp\obj\Debug\net10.0\VoiceDsp.dll
+C:\Users\kaayr\OneDrive\Desktop\Karakule\KaraKule\AgentTemp\VoiceDsp\obj\Debug\net10.0\refint\VoiceDsp.dll
+C:\Users\kaayr\OneDrive\Desktop\Karakule\KaraKule\AgentTemp\VoiceDsp\obj\Debug\net10.0\VoiceDsp.pdb
+C:\Users\kaayr\OneDrive\Desktop\Karakule\KaraKule\AgentTemp\VoiceDsp\obj\Debug\net10.0\VoiceDsp.genruntimeconfig.cache
+C:\Users\kaayr\OneDrive\Desktop\Karakule\KaraKule\AgentTemp\VoiceDsp\obj\Debug\net10.0\ref\VoiceDsp.dll
